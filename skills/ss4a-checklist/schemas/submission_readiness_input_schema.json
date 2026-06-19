@@ -1,0 +1,69 @@
+{
+  "title": "SS4A Submission Readiness Input Schema",
+  "type": "object",
+  "properties": {
+    "grant_type": {
+      "type": "string",
+      "enum": [
+        "Planning and Demonstration",
+        "Implementation",
+        "Unknown"
+      ]
+    },
+    "lead_applicant_name": {
+      "type": "string"
+    },
+    "legal_entity_name": {
+      "type": "string"
+    },
+    "uei": {
+      "type": "string"
+    },
+    "cage_code": {
+      "type": "string"
+    },
+    "sam_status_evidence": {
+      "type": "string"
+    },
+    "valid_eval_portal": {
+      "type": "string"
+    },
+    "project_title": {
+      "type": "string"
+    },
+    "federal_request": {
+      "type": "number"
+    },
+    "non_federal_match": {
+      "type": "number"
+    },
+    "total_project_cost": {
+      "type": "number"
+    },
+    "other_federal_funds": {
+      "type": "number"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file_name": {
+            "type": "string"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "grant_type",
+    "lead_applicant_name",
+    "project_title"
+  ]
+}
